@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+MiniCPBP/target/
+MiniCPBP/dependency-reduced-pom.xml
+
+ConsFormer/data/
+ConsFormer/saved_models/
+ConsFormer/results/
+
+recurrent_transformer/data/sudoku-hard/
+recurrent_transformer/data/sudoku-hard.zip
+
+*.log
+.DS_Store
